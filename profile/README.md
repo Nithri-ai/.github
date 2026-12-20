@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../assets/nithri-mark.png">
-    <source media="(prefers-color-scheme: light)" srcset="../assets/nithri-mark-light.png">
-    <img src="../assets/nithri-mark.png" alt="Nithri" width="112">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nithri-ai/.github/main/assets/nithri-mark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nithri-ai/.github/main/assets/nithri-mark-light.png">
+    <img src="https://raw.githubusercontent.com/Nithri-ai/.github/main/assets/nithri-mark.png" alt="Nithri" width="112">
   </picture>
 </p>
 
